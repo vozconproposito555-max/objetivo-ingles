@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Objetivo Inglés</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <div class="card-wrap">
+
+      <div class="hero">
+        <img src="assets/hero.png" alt="Foto de éxito: alguien hablando con seguridad">
+        <div class="hero-overlay"></div>
+        <div class="hero-caption">Tú puedes lograrlo.</div>
+      </div>
+
+      <div class="header">
+        <div class="title" id="title"></div>
+        <div class="date-label" id="dateLabel"></div>
+      </div>
+
+      <div class="tabs">
+        <div class="tab" id="tabHoy">Hoy</div>
+        <div class="tab" id="tabRacha">Racha</div>
+      </div>
+
+      <div id="viewHoy">
+        <div class="panel">
+          <div class="panel-row">
+            <span class="panel-label">Progreso de hoy</span>
+            <span class="panel-count" id="doneCount">0/5 bloques</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+          <div class="status-note" id="statusNote"></div>
+        </div>
+
+        <div id="blocksList"></div>
+      </div>
+
+      <div id="viewRacha" style="display:none;">
+        <div class="panel streak-panel">
+          <div class="streak-title">Racha actual</div>
+          <div class="streak-num" id="streakNum">0</div>
+          <div class="streak-label" id="streakLabel">días seguidos hablando</div>
+        </div>
+
+        <div class="panel">
+          <div class="calendar-title">Últimos 28 días · acción core (hablar)</div>
+          <div class="calendar-grid" id="calendarGrid"></div>
+        </div>
+
+        <div class="panel total-panel">
+          <span class="panel-label">Días practicados en total</span>
+          <span class="total-num" id="totalDays">0</span>
+        </div>
+
+        <div class="milestone">
+          <div class="milestone-label" id="milestoneLabel"></div>
+          <div class="milestone-focus" id="milestoneFocus"></div>
+          <div class="milestone-hito" id="milestoneHito"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
